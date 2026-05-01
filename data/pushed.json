@@ -1,0 +1,1130 @@
+[
+  {
+    "id": "match-lp-mendoza-fund-vesper",
+    "lpId": "lp-mendoza",
+    "fundId": "fund-vesper",
+    "score": 93,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Global Macro is Mendoza's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $10M–$30M ticket fits inside Vesper Macro Partners's $5M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Discretionary aligns with Mendoza's themes: G10 FX, EM rates",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 83,
+        "weighted": 12.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 85,
+        "weighted": 8.5
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 65,
+        "weighted": 3.3
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "pushed",
+    "pushedAt": "2026-05-01T11:29:44.163Z",
+    "pushedBy": "csm-phoebe",
+    "lpStatus": "pending",
+    "fundStatus": "pending",
+    "emailLog": [
+      {
+        "id": "email-match-lp-mendoza-fund-vesper-lp",
+        "side": "lp",
+        "sentAt": "2026-05-01T11:29:44.163Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "imendoza@mendoza-co.com",
+          "subject": "Introduction to Vesper Macro Partners — Global Macro Strategy",
+          "body": "Hi Isabella,\n\nI wanted to introduce you to Vesper Macro Partners...\n\nBest,\nPhoebe"
+        }
+      },
+      {
+        "id": "email-match-lp-mendoza-fund-vesper-fund",
+        "side": "fund",
+        "sentAt": "2026-05-01T11:29:44.163Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "svoss@vesper-macro.com",
+          "subject": "Qualified Investor Introduction — Mendoza Family Office",
+          "body": "Hi Sebastian,\n\nI'd like to introduce you to Mendoza Family Office...\n\nBest,\nPhoebe"
+        }
+      }
+    ]
+  },
+  {
+    "id": "match-lp-glenfield-fund-brightwater",
+    "lpId": "lp-glenfield",
+    "fundId": "fund-brightwater",
+    "score": 93,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Direct Lending is Glenfield's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $50M–$300M ticket fits inside Brightwater Credit's $25M–$250M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Senior Secured aligns with Glenfield's themes: Sponsor-backed, Mid-Market",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 90,
+        "weighted": 13.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 66,
+        "weighted": 6.6
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "pushed",
+    "pushedAt": "2026-04-30T11:29:44.163Z",
+    "pushedBy": "csm-phoebe",
+    "lpStatus": "pending",
+    "fundStatus": "pending",
+    "emailLog": [
+      {
+        "id": "email-match-lp-glenfield-fund-brightwater-lp",
+        "side": "lp",
+        "sentAt": "2026-04-30T11:29:44.163Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "mfoster@glenfield-insurance.com",
+          "subject": "Introduction to Brightwater Credit — Direct Lending Strategy",
+          "body": "Hi Margaret,\n\nI wanted to introduce you to Brightwater Credit...\n\nBest,\nPhoebe"
+        }
+      },
+      {
+        "id": "email-match-lp-glenfield-fund-brightwater-fund",
+        "side": "fund",
+        "sentAt": "2026-04-30T11:29:44.163Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "abright@brightwatercredit.com",
+          "subject": "Qualified Investor Introduction — Glenfield Insurance Group",
+          "body": "Hi Andrea,\n\nI'd like to introduce you to Glenfield Insurance Group...\n\nBest,\nPhoebe"
+        }
+      }
+    ]
+  },
+  {
+    "id": "match-lp-halberd-fund-linden",
+    "lpId": "lp-halberd",
+    "fundId": "fund-linden",
+    "score": 93,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Healthcare is Halberd's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $3M–$15M ticket fits inside Linden Healthcare Partners's $5M–$40M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Healthcare L/S aligns with Halberd's themes: Services, Biopharma",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 77,
+        "weighted": 11.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 99,
+        "weighted": 9.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 34,
+        "weighted": 1.7
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "pushed",
+    "pushedAt": "2026-04-30T11:29:44.164Z",
+    "pushedBy": "csm-phoebe",
+    "lpStatus": "pending",
+    "fundStatus": "pending",
+    "emailLog": [
+      {
+        "id": "email-match-lp-halberd-fund-linden-lp",
+        "side": "lp",
+        "sentAt": "2026-04-30T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "aosei@halberd-foundation.org",
+          "subject": "Introduction to Linden Healthcare Partners — Healthcare Strategy",
+          "body": "Hi Amara,\n\nI wanted to introduce you to Linden Healthcare Partners...\n\nBest,\nPhoebe"
+        }
+      },
+      {
+        "id": "email-match-lp-halberd-fund-linden-fund",
+        "side": "fund",
+        "sentAt": "2026-04-30T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "slinden@linden-healthcare.com",
+          "subject": "Qualified Investor Introduction — Halberd Foundation",
+          "body": "Hi Dr. Sarah,\n\nI'd like to introduce you to Halberd Foundation...\n\nBest,\nPhoebe"
+        }
+      }
+    ]
+  },
+  {
+    "id": "match-lp-larkspur-fund-polaris",
+    "lpId": "lp-larkspur",
+    "fundId": "fund-polaris",
+    "score": 92,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Growth Equity is Larkspur's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $10M–$50M ticket fits inside Polaris Growth Equity's $10M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Growth Buyout aligns with Larkspur's themes: SaaS, Consumer Tech",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 48-month lock is 12 months over their 36-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 88,
+        "weighted": 13.2
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 4,
+        "weighted": 0.2
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "pushed",
+    "pushedAt": "2026-04-28T11:29:44.164Z",
+    "pushedBy": "csm-phoebe",
+    "lpStatus": "viewed",
+    "fundStatus": "pending",
+    "emailLog": [
+      {
+        "id": "email-match-lp-larkspur-fund-polaris-lp",
+        "side": "lp",
+        "sentAt": "2026-04-28T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "dwhitmore@larkspur-endowment.edu",
+          "subject": "Introduction to Polaris Growth Equity — Growth Equity Strategy",
+          "body": "Hi Diane,\n\nI wanted to introduce you to Polaris Growth Equity...\n\nBest,\nPhoebe"
+        }
+      },
+      {
+        "id": "email-match-lp-larkspur-fund-polaris-fund",
+        "side": "fund",
+        "sentAt": "2026-04-28T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "estark@polariscap.com",
+          "subject": "Qualified Investor Introduction — Larkspur Endowment",
+          "body": "Hi Emily,\n\nI'd like to introduce you to Larkspur Endowment...\n\nBest,\nPhoebe"
+        }
+      }
+    ]
+  },
+  {
+    "id": "match-lp-drayson-fund-vesper",
+    "lpId": "lp-drayson",
+    "fundId": "fund-vesper",
+    "score": 92,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Global Macro is Drayson's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $20M–$80M ticket fits inside Vesper Macro Partners's $5M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on U K",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 91,
+        "weighted": 13.7
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 68,
+        "weighted": 6.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "pushed",
+    "pushedAt": "2026-04-26T11:29:44.164Z",
+    "pushedBy": "csm-phoebe",
+    "lpStatus": "reviewed",
+    "fundStatus": "viewed",
+    "emailLog": [
+      {
+        "id": "email-match-lp-drayson-fund-vesper-lp",
+        "side": "lp",
+        "sentAt": "2026-04-26T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "hdrayson@drayson-whitfield.co.uk",
+          "subject": "Introduction to Vesper Macro Partners — Global Macro Strategy",
+          "body": "Hi Hugo,\n\nI wanted to introduce you to Vesper Macro Partners...\n\nBest,\nPhoebe"
+        }
+      },
+      {
+        "id": "email-match-lp-drayson-fund-vesper-fund",
+        "side": "fund",
+        "sentAt": "2026-04-26T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "svoss@vesper-macro.com",
+          "subject": "Qualified Investor Introduction — Drayson & Whitfield",
+          "body": "Hi Sebastian,\n\nI'd like to introduce you to Drayson & Whitfield...\n\nBest,\nPhoebe"
+        }
+      }
+    ]
+  },
+  {
+    "id": "match-lp-chestnut-fund-aldercrest",
+    "lpId": "lp-chestnut",
+    "fundId": "fund-aldercrest",
+    "score": 91,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Long/Short Equity is Chestnut's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $10M–$40M ticket fits inside Aldercrest Capital's $10M–$100M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 80,
+        "weighted": 12
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 88,
+        "weighted": 8.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 81,
+        "weighted": 4.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "pushed",
+    "pushedAt": "2026-04-24T11:29:44.164Z",
+    "pushedBy": "csm-phoebe",
+    "lpStatus": "viewed",
+    "fundStatus": "reviewed",
+    "emailLog": [
+      {
+        "id": "email-match-lp-chestnut-fund-aldercrest-lp",
+        "side": "lp",
+        "sentAt": "2026-04-24T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "vnakamura@chestnuthill.edu",
+          "subject": "Introduction to Aldercrest Capital — Long Short Equity Strategy",
+          "body": "Hi Vera,\n\nI wanted to introduce you to Aldercrest Capital...\n\nBest,\nPhoebe"
+        }
+      },
+      {
+        "id": "email-match-lp-chestnut-fund-aldercrest-fund",
+        "side": "fund",
+        "sentAt": "2026-04-24T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "jalderman@aldercrest.com",
+          "subject": "Qualified Investor Introduction — Chestnut Hill Endowment",
+          "body": "Hi Jonathan,\n\nI'd like to introduce you to Chestnut Hill Endowment...\n\nBest,\nPhoebe"
+        }
+      }
+    ]
+  },
+  {
+    "id": "match-lp-northwind-fund-forge",
+    "lpId": "lp-northwind",
+    "fundId": "fund-forge",
+    "score": 89,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Private Equity is Northwind's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $25M–$100M ticket fits inside Forge Mid-Market's $25M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 83,
+        "weighted": 12.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 72,
+        "weighted": 7.2
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "pushed",
+    "pushedAt": "2026-04-21T11:29:44.164Z",
+    "pushedBy": "csm-phoebe",
+    "lpStatus": "reviewed",
+    "fundStatus": "reviewed",
+    "emailLog": [
+      {
+        "id": "email-match-lp-northwind-fund-forge-lp",
+        "side": "lp",
+        "sentAt": "2026-04-21T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "tblackwell@northwind-cap.com",
+          "subject": "Introduction to Forge Mid-Market — Private Equity Strategy",
+          "body": "Hi Thomas,\n\nI wanted to introduce you to Forge Mid-Market...\n\nBest,\nPhoebe"
+        }
+      },
+      {
+        "id": "email-match-lp-northwind-fund-forge-fund",
+        "side": "fund",
+        "sentAt": "2026-04-21T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "dforrest@forgecap.com",
+          "subject": "Qualified Investor Introduction — Northwind Capital Partners",
+          "body": "Hi David,\n\nI'd like to introduce you to Northwind Capital Partners...\n\nBest,\nPhoebe"
+        }
+      }
+    ]
+  },
+  {
+    "id": "match-lp-northwind-fund-polaris",
+    "lpId": "lp-northwind",
+    "fundId": "fund-polaris",
+    "score": 88,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Growth Equity is Northwind's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $25M–$100M ticket fits inside Polaris Growth Equity's $10M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Growth Buyout aligns with Northwind's themes: B2B SaaS, Marketplace",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 82,
+        "weighted": 12.3
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 65,
+        "weighted": 6.5
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "pushed",
+    "pushedAt": "2026-04-01T11:29:44.164Z",
+    "pushedBy": "csm-phoebe",
+    "lpStatus": "stale",
+    "fundStatus": "stale",
+    "emailLog": [
+      {
+        "id": "email-match-lp-northwind-fund-polaris-lp",
+        "side": "lp",
+        "sentAt": "2026-04-01T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "tblackwell@northwind-cap.com",
+          "subject": "Introduction to Polaris Growth Equity — Growth Equity Strategy",
+          "body": "Hi Thomas,\n\nI wanted to introduce you to Polaris Growth Equity...\n\nBest,\nPhoebe"
+        }
+      },
+      {
+        "id": "email-match-lp-northwind-fund-polaris-fund",
+        "side": "fund",
+        "sentAt": "2026-04-01T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "estark@polariscap.com",
+          "subject": "Qualified Investor Introduction — Northwind Capital Partners",
+          "body": "Hi Emily,\n\nI'd like to introduce you to Northwind Capital Partners...\n\nBest,\nPhoebe"
+        }
+      }
+    ]
+  },
+  {
+    "id": "match-lp-marwick-fund-sumak",
+    "lpId": "lp-marwick",
+    "fundId": "fund-sumak",
+    "score": 87,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Infrastructure is Marwick's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $75M–$250M ticket fits inside Sumak Infrastructure's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Core-Plus aligns with Marwick's themes: Renewables, Digital Infrastructure",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Geographic fit: confirm appetite for UK-domiciled managers",
+        "severity": "low",
+        "dimension": "geographicFit"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 85,
+        "weighted": 12.8
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 69,
+        "weighted": 6.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 60,
+        "weighted": 6
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 56,
+        "weighted": 2.8
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "pushed",
+    "pushedAt": "2026-04-17T11:29:44.164Z",
+    "pushedBy": "csm-phoebe",
+    "lpStatus": "accepted",
+    "fundStatus": "accepted",
+    "emailLog": [
+      {
+        "id": "email-match-lp-marwick-fund-sumak-lp",
+        "side": "lp",
+        "sentAt": "2026-04-17T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "gthornton@marwick-srs.gov",
+          "subject": "Introduction to Sumak Infrastructure — Infrastructure Strategy",
+          "body": "Hi Gary,\n\nI wanted to introduce you to Sumak Infrastructure...\n\nBest,\nPhoebe"
+        }
+      },
+      {
+        "id": "email-match-lp-marwick-fund-sumak-fund",
+        "side": "fund",
+        "sentAt": "2026-04-17T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "jsumak@sumakcap.com",
+          "subject": "Qualified Investor Introduction — Marwick State Retirement System",
+          "body": "Hi James,\n\nI'd like to introduce you to Marwick State Retirement System...\n\nBest,\nPhoebe"
+        }
+      }
+    ]
+  },
+  {
+    "id": "match-lp-sandalwood-fund-forge",
+    "lpId": "lp-sandalwood",
+    "fundId": "fund-forge",
+    "score": 86,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Private Equity is Sandalwood's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $15M–$50M ticket fits inside Forge Mid-Market's $25M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 60-month lock is 24 months over their 36-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 73,
+        "weighted": 11
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 88,
+        "weighted": 8.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "pushed",
+    "pushedAt": "2026-04-11T11:29:44.164Z",
+    "pushedBy": "csm-phoebe",
+    "lpStatus": "declined",
+    "fundStatus": "reviewed",
+    "emailLog": [
+      {
+        "id": "email-match-lp-sandalwood-fund-forge-lp",
+        "side": "lp",
+        "sentAt": "2026-04-11T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "cthorn@sandalwood-fi.com",
+          "subject": "Introduction to Forge Mid-Market — Private Equity Strategy",
+          "body": "Hi Charles,\n\nI wanted to introduce you to Forge Mid-Market...\n\nBest,\nPhoebe"
+        }
+      },
+      {
+        "id": "email-match-lp-sandalwood-fund-forge-fund",
+        "side": "fund",
+        "sentAt": "2026-04-11T11:29:44.164Z",
+        "draft": {
+          "from": "pwilloughby@iconnections.io",
+          "to": "dforrest@forgecap.com",
+          "subject": "Qualified Investor Introduction — Sandalwood Family Investments",
+          "body": "Hi David,\n\nI'd like to introduce you to Sandalwood Family Investments...\n\nBest,\nPhoebe"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,642 @@
+[
+  {
+    "id": "lp-pinehurst",
+    "name": "Pinehurst Pension Trust",
+    "type": "PublicPension",
+    "aum": 42000000000,
+    "aumLabel": "$42B",
+    "hqCity": "Hartford",
+    "hqCountry": "USA",
+    "brandColor": "#2E6EA6",
+    "initials": "PP",
+    "primaryContact": {
+      "id": "contact-pp-1",
+      "firstName": "Robert",
+      "lastName": "Gallagher",
+      "title": "Chief Investment Officer",
+      "email": "rgallagher@pinehurst-pension.org"
+    },
+    "ownerCsmId": "csm-phoebe",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "LongShortEquity", "priority": 1, "themes": ["Large Cap", "Value"]},
+        {"strategy": "Credit", "priority": 2, "themes": ["Investment Grade", "High Yield"]},
+        {"strategy": "Infrastructure", "priority": 3, "themes": ["Renewables", "Transport"]}
+      ],
+      "strategiesExcluded": ["BioTech", "VC"],
+      "fundAumRange": [2000000000, 20000000000],
+      "firmAumRange": [1000000000, 50000000000],
+      "ticketRange": [50000000, 200000000],
+      "geographicFocus": ["NorthAmerica", "Europe"],
+      "geographicExcluded": ["EmergingMarkets", "LatinAmerica"],
+      "lockupMaxMonths": 24,
+      "managementFeeMaxPct": 1.75,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 7,
+      "existingExposures": [
+        {"strategy": "LongShortEquity", "firmIds": []},
+        {"strategy": "Credit", "firmIds": []}
+      ],
+      "esgRequired": true,
+      "notes": "Pinehurst is actively building alternatives exposure. They require full ESG integration and prefer managers with established compliance infrastructure. Governance reporting is a hard requirement for board presentations.",
+      "updatedAt": "2026-03-15T09:00:00Z"
+    }
+  },
+  {
+    "id": "lp-larkspur",
+    "name": "Larkspur Endowment",
+    "type": "Endowment",
+    "aum": 8000000000,
+    "aumLabel": "$8B",
+    "hqCity": "Boston",
+    "hqCountry": "USA",
+    "brandColor": "#3A7D5A",
+    "initials": "LE",
+    "primaryContact": {
+      "id": "contact-le-1",
+      "firstName": "Diane",
+      "lastName": "Whitmore",
+      "title": "VP Investments",
+      "email": "dwhitmore@larkspur-endowment.edu"
+    },
+    "ownerCsmId": "csm-phoebe",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "GrowthEquity", "priority": 1, "themes": ["SaaS", "Consumer Tech"]},
+        {"strategy": "VC", "priority": 2, "themes": ["Series A/B", "Climate Tech"]},
+        {"strategy": "LongShortEquity", "priority": 3, "themes": ["Tech", "Healthcare"]}
+      ],
+      "strategiesExcluded": ["DirectLending", "Infrastructure"],
+      "fundAumRange": [500000000, 5000000000],
+      "firmAumRange": [500000000, 10000000000],
+      "ticketRange": [10000000, 50000000],
+      "geographicFocus": ["NorthAmerica", "Europe"],
+      "geographicExcluded": ["LatinAmerica"],
+      "lockupMaxMonths": 36,
+      "managementFeeMaxPct": 2.0,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 5,
+      "existingExposures": [
+        {"strategy": "GrowthEquity", "firmIds": []}
+      ],
+      "esgRequired": false,
+      "notes": "Larkspur runs a 10-year investment horizon. They have significant PE/VC exposure already and are looking for differentiated tech-focused growth equity. Open to emerging managers with strong track records.",
+      "updatedAt": "2026-04-01T10:00:00Z"
+    }
+  },
+  {
+    "id": "lp-mendoza",
+    "name": "Mendoza Family Office",
+    "type": "FamilyOffice",
+    "aum": 2400000000,
+    "aumLabel": "$2.4B",
+    "hqCity": "Miami",
+    "hqCountry": "USA",
+    "brandColor": "#C47A2E",
+    "initials": "MF",
+    "primaryContact": {
+      "id": "contact-mf-1",
+      "firstName": "Isabella",
+      "lastName": "Mendoza",
+      "title": "Managing Director",
+      "email": "imendoza@mendoza-co.com"
+    },
+    "ownerCsmId": "csm-phoebe",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "GlobalMacro", "priority": 1, "themes": ["G10 FX", "EM rates", "Commodities"]},
+        {"strategy": "LongShortEquity", "priority": 2, "themes": ["TMT", "Consumer"]},
+        {"strategy": "Credit", "priority": 3, "themes": ["Distressed", "Special Sits"]}
+      ],
+      "strategiesExcluded": ["VC", "BioTech"],
+      "fundAumRange": [500000000, 5000000000],
+      "firmAumRange": [500000000, 15000000000],
+      "ticketRange": [10000000, 30000000],
+      "geographicFocus": ["NorthAmerica", "Europe", "UK", "Global"],
+      "geographicExcluded": [],
+      "lockupMaxMonths": 18,
+      "managementFeeMaxPct": 2.0,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 5,
+      "existingExposures": [
+        {"strategy": "LongShortEquity", "firmIds": []}
+      ],
+      "esgRequired": false,
+      "notes": "Mendoza FO prefers high liquidity with monthly or quarterly redemptions where possible. They have a macro overlay book and seek uncorrelated managers. Currency-neutral returns are preferred.",
+      "updatedAt": "2026-04-10T14:00:00Z"
+    }
+  },
+  {
+    "id": "lp-northwind",
+    "name": "Northwind Capital Partners",
+    "type": "FundOfFunds",
+    "aum": 14000000000,
+    "aumLabel": "$14B",
+    "hqCity": "New York",
+    "hqCountry": "USA",
+    "brandColor": "#4A6FA5",
+    "initials": "NC",
+    "primaryContact": {
+      "id": "contact-nc-1",
+      "firstName": "Thomas",
+      "lastName": "Blackwell",
+      "title": "Senior Portfolio Manager",
+      "email": "tblackwell@northwind-cap.com"
+    },
+    "ownerCsmId": "csm-marcus",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "PrivateEquity", "priority": 1, "themes": ["Buyout", "Mid-Market"]},
+        {"strategy": "GrowthEquity", "priority": 2, "themes": ["B2B SaaS", "Marketplace"]},
+        {"strategy": "Credit", "priority": 3, "themes": ["Senior Secured", "Direct Lending"]}
+      ],
+      "strategiesExcluded": ["BioTech"],
+      "fundAumRange": [1000000000, 20000000000],
+      "firmAumRange": [2000000000, 50000000000],
+      "ticketRange": [25000000, 100000000],
+      "geographicFocus": ["NorthAmerica", "Europe"],
+      "geographicExcluded": ["EmergingMarkets"],
+      "lockupMaxMonths": 60,
+      "managementFeeMaxPct": 2.0,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 8,
+      "existingExposures": [
+        {"strategy": "PrivateEquity", "firmIds": []}
+      ],
+      "esgRequired": false,
+      "notes": "Northwind builds diversified alternatives portfolios for institutional clients. They focus on top-quartile managers with at least $1B in AUM. They have a 3-person diligence team that needs complete data rooms.",
+      "updatedAt": "2026-02-20T09:00:00Z"
+    }
+  },
+  {
+    "id": "lp-glenfield",
+    "name": "Glenfield Insurance Group",
+    "type": "Insurance",
+    "aum": 28000000000,
+    "aumLabel": "$28B",
+    "hqCity": "Hartford",
+    "hqCountry": "USA",
+    "brandColor": "#1B6B8A",
+    "initials": "GI",
+    "primaryContact": {
+      "id": "contact-gi-1",
+      "firstName": "Margaret",
+      "lastName": "Foster",
+      "title": "Head of Alternative Investments",
+      "email": "mfoster@glenfield-insurance.com"
+    },
+    "ownerCsmId": "csm-phoebe",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "DirectLending", "priority": 1, "themes": ["Senior Secured", "Sponsor-backed", "Mid-Market"]},
+        {"strategy": "RealEstate", "priority": 2, "themes": ["Core", "Core-Plus", "Industrial"]},
+        {"strategy": "Infrastructure", "priority": 3, "themes": ["Renewables", "Digital", "Transport"]}
+      ],
+      "strategiesExcluded": ["VC", "BioTech", "Quant"],
+      "fundAumRange": [2000000000, 30000000000],
+      "firmAumRange": [3000000000, 80000000000],
+      "ticketRange": [50000000, 300000000],
+      "geographicFocus": ["NorthAmerica", "Europe"],
+      "geographicExcluded": ["EmergingMarkets", "LatinAmerica", "AsiaPacific"],
+      "lockupMaxMonths": 12,
+      "managementFeeMaxPct": 1.5,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 8,
+      "existingExposures": [
+        {"strategy": "DirectLending", "firmIds": []},
+        {"strategy": "RealEstate", "firmIds": []}
+      ],
+      "esgRequired": true,
+      "notes": "Glenfield has NAIC capital requirements affecting strategy selection. They prefer predictable cash yields and prioritize capital preservation. NAIC RBC ratio impact must be under 10%.",
+      "updatedAt": "2026-04-05T11:00:00Z"
+    }
+  },
+  {
+    "id": "lp-cobalt",
+    "name": "Cobalt Bridge Foundation",
+    "type": "Foundation",
+    "aum": 3100000000,
+    "aumLabel": "$3.1B",
+    "hqCity": "San Francisco",
+    "hqCountry": "USA",
+    "brandColor": "#3D5A8A",
+    "initials": "CB",
+    "primaryContact": {
+      "id": "contact-cb-1",
+      "firstName": "Dr. Patricia",
+      "lastName": "Cheng",
+      "title": "Chief Investment Officer",
+      "email": "pcheng@cobaltbridge.org"
+    },
+    "ownerCsmId": "csm-phoebe",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "VC", "priority": 1, "themes": ["Climate Tech", "SaaS", "Fintech", "Health Tech"]},
+        {"strategy": "GrowthEquity", "priority": 2, "themes": ["Impact", "Climate", "EdTech"]},
+        {"strategy": "Healthcare", "priority": 3, "themes": ["Digital Health", "Biopharma", "MedTech"]}
+      ],
+      "strategiesExcluded": ["GlobalMacro", "Quant", "DistressedDebt"],
+      "fundAumRange": [100000000, 2000000000],
+      "firmAumRange": [200000000, 5000000000],
+      "ticketRange": [5000000, 25000000],
+      "geographicFocus": ["NorthAmerica", "Europe"],
+      "geographicExcluded": ["EmergingMarkets"],
+      "lockupMaxMonths": 48,
+      "managementFeeMaxPct": 2.0,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 4,
+      "existingExposures": [
+        {"strategy": "VC", "firmIds": []}
+      ],
+      "esgRequired": true,
+      "notes": "Cobalt Bridge has a strong impact mandate — 30% of portfolio must meet UNPRI criteria. They run a 5% annual distribution requirement and need inflation-beating real returns. Climate solutions and health innovation are priority themes.",
+      "updatedAt": "2026-03-28T15:00:00Z"
+    }
+  },
+  {
+    "id": "lp-marwick",
+    "name": "Marwick State Retirement System",
+    "type": "PublicPension",
+    "aum": 24000000000,
+    "aumLabel": "$24B",
+    "hqCity": "Sacramento",
+    "hqCountry": "USA",
+    "brandColor": "#5C4494",
+    "initials": "MS",
+    "primaryContact": {
+      "id": "contact-ms-1",
+      "firstName": "Gary",
+      "lastName": "Thornton",
+      "title": "Director of Alternatives",
+      "email": "gthornton@marwick-srs.gov"
+    },
+    "ownerCsmId": "csm-james",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "Infrastructure", "priority": 1, "themes": ["Renewables", "Digital Infrastructure", "Social"]},
+        {"strategy": "RealEstate", "priority": 2, "themes": ["Core", "Diversified", "Industrial"]},
+        {"strategy": "Credit", "priority": 3, "themes": ["Investment Grade", "Direct Lending"]}
+      ],
+      "strategiesExcluded": ["VC", "BioTech", "Quant"],
+      "fundAumRange": [2000000000, 25000000000],
+      "firmAumRange": [3000000000, 60000000000],
+      "ticketRange": [75000000, 250000000],
+      "geographicFocus": ["NorthAmerica", "Europe"],
+      "geographicExcluded": ["EmergingMarkets", "LatinAmerica"],
+      "lockupMaxMonths": 60,
+      "managementFeeMaxPct": 1.5,
+      "performanceFeeMaxPct": 15,
+      "trackRecordMinYears": 10,
+      "existingExposures": [
+        {"strategy": "Infrastructure", "firmIds": []},
+        {"strategy": "RealEstate", "firmIds": []}
+      ],
+      "esgRequired": true,
+      "notes": "Marwick is subject to CalPERS-style investment policies requiring formal ESG screening, annual disclosure, and 30-day consultant review period. They have $4B earmarked for infrastructure over the next 2 years.",
+      "updatedAt": "2026-01-15T09:00:00Z"
+    }
+  },
+  {
+    "id": "lp-chestnut",
+    "name": "Chestnut Hill Endowment",
+    "type": "Endowment",
+    "aum": 4200000000,
+    "aumLabel": "$4.2B",
+    "hqCity": "Philadelphia",
+    "hqCountry": "USA",
+    "brandColor": "#8B5E2A",
+    "initials": "CH",
+    "primaryContact": {
+      "id": "contact-ch-1",
+      "firstName": "Vera",
+      "lastName": "Nakamura",
+      "title": "Portfolio Manager",
+      "email": "vnakamura@chestnuthill.edu"
+    },
+    "ownerCsmId": "csm-olivia",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "LongShortEquity", "priority": 1, "themes": ["Fundamental", "Value", "Tech L/S"]},
+        {"strategy": "EventDriven", "priority": 2, "themes": ["Merger Arb", "Activism", "Restructuring"]},
+        {"strategy": "Credit", "priority": 3, "themes": ["High Yield", "Convertibles"]}
+      ],
+      "strategiesExcluded": ["Infrastructure", "RealEstate"],
+      "fundAumRange": [500000000, 8000000000],
+      "firmAumRange": [500000000, 15000000000],
+      "ticketRange": [10000000, 40000000],
+      "geographicFocus": ["NorthAmerica", "Europe", "UK"],
+      "geographicExcluded": ["EmergingMarkets", "LatinAmerica"],
+      "lockupMaxMonths": 24,
+      "managementFeeMaxPct": 2.0,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 5,
+      "existingExposures": [
+        {"strategy": "LongShortEquity", "firmIds": []}
+      ],
+      "esgRequired": false,
+      "notes": "Chestnut Hill uses a Yale-model allocation. They prefer absolute return vehicles and have significant existing L/S exposure. New allocations must be uncorrelated to existing book.",
+      "updatedAt": "2026-04-12T10:00:00Z"
+    }
+  },
+  {
+    "id": "lp-sandalwood",
+    "name": "Sandalwood Family Investments",
+    "type": "FamilyOffice",
+    "aum": 5800000000,
+    "aumLabel": "$5.8B",
+    "hqCity": "Greenwich",
+    "hqCountry": "USA",
+    "brandColor": "#7A6040",
+    "initials": "SF",
+    "primaryContact": {
+      "id": "contact-sf-1",
+      "firstName": "Charles",
+      "lastName": "Thornbury",
+      "title": "Chief Investment Officer",
+      "email": "cthorn@sandalwood-fi.com"
+    },
+    "ownerCsmId": "csm-phoebe",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "PrivateEquity", "priority": 1, "themes": ["Buyout", "Carve-outs", "Services"]},
+        {"strategy": "GrowthEquity", "priority": 2, "themes": ["B2B Tech", "Healthcare Services"]},
+        {"strategy": "GlobalMacro", "priority": 3, "themes": ["Macro", "Commodities"]}
+      ],
+      "strategiesExcluded": ["BioTech"],
+      "fundAumRange": [500000000, 10000000000],
+      "firmAumRange": [1000000000, 20000000000],
+      "ticketRange": [15000000, 50000000],
+      "geographicFocus": ["NorthAmerica", "Europe"],
+      "geographicExcluded": ["EmergingMarkets"],
+      "lockupMaxMonths": 36,
+      "managementFeeMaxPct": 2.0,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 7,
+      "existingExposures": [
+        {"strategy": "PrivateEquity", "firmIds": []},
+        {"strategy": "GrowthEquity", "firmIds": []}
+      ],
+      "esgRequired": false,
+      "notes": "Sandalwood is a multigenerational family office with a 20-year investment horizon. They seek co-investment rights on larger deals and prefer GP relationships with strong value creation capabilities.",
+      "updatedAt": "2026-03-22T13:00:00Z"
+    }
+  },
+  {
+    "id": "lp-vermillion",
+    "name": "Vermillion Trust",
+    "type": "CorporatePension",
+    "aum": 11000000000,
+    "aumLabel": "$11B",
+    "hqCity": "Minneapolis",
+    "hqCountry": "USA",
+    "brandColor": "#943838",
+    "initials": "VT",
+    "primaryContact": {
+      "id": "contact-vt-1",
+      "firstName": "Kevin",
+      "lastName": "Larsen",
+      "title": "Head of Fixed Income & Alternatives",
+      "email": "klarsen@vermilliontrust.com"
+    },
+    "ownerCsmId": "csm-marcus",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "DirectLending", "priority": 1, "themes": ["Senior Secured", "Floating Rate"]},
+        {"strategy": "Credit", "priority": 2, "themes": ["Investment Grade", "High Yield"]},
+        {"strategy": "RealEstate", "priority": 3, "themes": ["Core", "Net Lease"]}
+      ],
+      "strategiesExcluded": ["VC", "BioTech", "GlobalMacro"],
+      "fundAumRange": [1000000000, 15000000000],
+      "firmAumRange": [2000000000, 30000000000],
+      "ticketRange": [25000000, 75000000],
+      "geographicFocus": ["NorthAmerica"],
+      "geographicExcluded": ["EmergingMarkets", "AsiaPacific", "LatinAmerica", "Japan"],
+      "lockupMaxMonths": 12,
+      "managementFeeMaxPct": 1.5,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 8,
+      "existingExposures": [
+        {"strategy": "DirectLending", "firmIds": []},
+        {"strategy": "Credit", "firmIds": []}
+      ],
+      "esgRequired": true,
+      "notes": "Vermillion has an LDI framework — liability matching is primary. They need quarterly distributions and prefer senior secured instruments. Floating rate credit is a top priority this year.",
+      "updatedAt": "2026-02-10T09:00:00Z"
+    }
+  },
+  {
+    "id": "lp-halberd",
+    "name": "Halberd Foundation",
+    "type": "Foundation",
+    "aum": 1600000000,
+    "aumLabel": "$1.6B",
+    "hqCity": "Chicago",
+    "hqCountry": "USA",
+    "brandColor": "#5A7A4A",
+    "initials": "HF",
+    "primaryContact": {
+      "id": "contact-hf-1",
+      "firstName": "Amara",
+      "lastName": "Osei",
+      "title": "Investment Director",
+      "email": "aosei@halberd-foundation.org"
+    },
+    "ownerCsmId": "csm-sofia",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "Healthcare", "priority": 1, "themes": ["Health Tech", "Services", "Biopharma"]},
+        {"strategy": "VC", "priority": 2, "themes": ["Health Tech", "BioTech", "Climate"]},
+        {"strategy": "GrowthEquity", "priority": 3, "themes": ["Health Services", "EdTech"]}
+      ],
+      "strategiesExcluded": ["GlobalMacro", "Quant", "DistressedDebt"],
+      "fundAumRange": [100000000, 3000000000],
+      "firmAumRange": [200000000, 8000000000],
+      "ticketRange": [3000000, 15000000],
+      "geographicFocus": ["NorthAmerica"],
+      "geographicExcluded": ["EmergingMarkets", "AsiaPacific", "Japan"],
+      "lockupMaxMonths": 48,
+      "managementFeeMaxPct": 2.0,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 3,
+      "existingExposures": [
+        {"strategy": "Healthcare", "firmIds": []},
+        {"strategy": "VC", "firmIds": []}
+      ],
+      "esgRequired": true,
+      "notes": "Halberd Foundation is mission-aligned to healthcare access and education. They seek thematic managers with strong healthcare networks. They are comfortable with emerging managers if thesis is differentiated.",
+      "updatedAt": "2026-04-18T14:00:00Z"
+    }
+  },
+  {
+    "id": "lp-drayson",
+    "name": "Drayson & Whitfield",
+    "type": "FundOfFunds",
+    "aum": 9000000000,
+    "aumLabel": "$9B",
+    "hqCity": "London",
+    "hqCountry": "UK",
+    "brandColor": "#2E5070",
+    "initials": "DW",
+    "primaryContact": {
+      "id": "contact-dw-1",
+      "firstName": "Hugo",
+      "lastName": "Drayson",
+      "title": "Managing Partner",
+      "email": "hdrayson@drayson-whitfield.co.uk"
+    },
+    "ownerCsmId": "csm-olivia",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "GlobalMacro", "priority": 1, "themes": ["Discretionary", "Systematic", "G10"]},
+        {"strategy": "Quant", "priority": 2, "themes": ["Trend Following", "Statistical Arb"]},
+        {"strategy": "EventDriven", "priority": 3, "themes": ["Merger Arb", "Special Situations"]}
+      ],
+      "strategiesExcluded": ["VC", "BioTech", "Infrastructure", "RealEstate"],
+      "fundAumRange": [500000000, 15000000000],
+      "firmAumRange": [500000000, 30000000000],
+      "ticketRange": [20000000, 80000000],
+      "geographicFocus": ["Global", "Europe", "UK", "NorthAmerica"],
+      "geographicExcluded": [],
+      "lockupMaxMonths": 24,
+      "managementFeeMaxPct": 2.0,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 5,
+      "existingExposures": [
+        {"strategy": "GlobalMacro", "firmIds": []},
+        {"strategy": "Quant", "firmIds": []}
+      ],
+      "esgRequired": false,
+      "notes": "Drayson & Whitfield allocates to liquid alternatives for their UCITS-compliant FoF vehicles. They value daily/weekly liquidity in the underlying and prefer managers with robust risk management frameworks.",
+      "updatedAt": "2026-03-05T10:00:00Z"
+    }
+  },
+  {
+    "id": "lp-eastpark",
+    "name": "Eastpark Insurance",
+    "type": "Insurance",
+    "aum": 32000000000,
+    "aumLabel": "$32B",
+    "hqCity": "Tokyo",
+    "hqCountry": "Japan",
+    "brandColor": "#6B4C8A",
+    "initials": "EI",
+    "primaryContact": {
+      "id": "contact-ei-1",
+      "firstName": "Kenji",
+      "lastName": "Yamamoto",
+      "title": "Head of International Investments",
+      "email": "kyamamoto@eastpark-ins.co.jp"
+    },
+    "ownerCsmId": "csm-james",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "Infrastructure", "priority": 1, "themes": ["Core", "Renewables", "Digital"]},
+        {"strategy": "RealEstate", "priority": 2, "themes": ["Core", "Logistics", "Office"]},
+        {"strategy": "DirectLending", "priority": 3, "themes": ["Senior Secured", "Large Cap"]}
+      ],
+      "strategiesExcluded": ["VC", "BioTech", "GlobalMacro", "Quant"],
+      "fundAumRange": [3000000000, 50000000000],
+      "firmAumRange": [5000000000, 100000000000],
+      "ticketRange": [100000000, 500000000],
+      "geographicFocus": ["NorthAmerica", "Europe", "AsiaPacific"],
+      "geographicExcluded": ["LatinAmerica", "EmergingMarkets"],
+      "lockupMaxMonths": 12,
+      "managementFeeMaxPct": 1.5,
+      "performanceFeeMaxPct": 15,
+      "trackRecordMinYears": 10,
+      "existingExposures": [
+        {"strategy": "Infrastructure", "firmIds": []},
+        {"strategy": "RealEstate", "firmIds": []}
+      ],
+      "esgRequired": false,
+      "notes": "Eastpark has FSA reporting requirements. They need USD-denominated or fully hedged returns. All managers must have Japanese-language reporting capability or a Tokyo-based IR contact.",
+      "updatedAt": "2026-01-30T08:00:00Z"
+    }
+  },
+  {
+    "id": "lp-montblanc",
+    "name": "Mont-Blanc Strategic Capital",
+    "type": "Sovereign",
+    "aum": 18000000000,
+    "aumLabel": "$18B",
+    "hqCity": "Geneva",
+    "hqCountry": "Switzerland",
+    "brandColor": "#3A5E6E",
+    "initials": "MB",
+    "primaryContact": {
+      "id": "contact-mb-1",
+      "firstName": "François",
+      "lastName": "Delacroix",
+      "title": "Chief Alternatives Officer",
+      "email": "fdelacroix@montblanc-sc.ch"
+    },
+    "ownerCsmId": "csm-marcus",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "GlobalMacro", "priority": 1, "themes": ["Discretionary", "EM rates", "G10 FX"]},
+        {"strategy": "Quant", "priority": 2, "themes": ["Multi-Factor", "CTA", "Vol"]},
+        {"strategy": "LongShortEquity", "priority": 3, "themes": ["Global", "Fundamental", "Quality"]}
+      ],
+      "strategiesExcluded": ["VC", "BioTech", "DistressedDebt"],
+      "fundAumRange": [2000000000, 30000000000],
+      "firmAumRange": [3000000000, 50000000000],
+      "ticketRange": [50000000, 200000000],
+      "geographicFocus": ["Global", "Europe", "NorthAmerica"],
+      "geographicExcluded": ["LatinAmerica"],
+      "lockupMaxMonths": 24,
+      "managementFeeMaxPct": 2.0,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 8,
+      "existingExposures": [
+        {"strategy": "GlobalMacro", "firmIds": []},
+        {"strategy": "Quant", "firmIds": []}
+      ],
+      "esgRequired": false,
+      "notes": "Mont-Blanc operates under Swiss FINMA regulation. They require AIFMD-compliant vehicles for European exposure and prefer CHF-denominated reporting where possible. Strong risk management infrastructure is required.",
+      "updatedAt": "2026-04-02T11:00:00Z"
+    }
+  },
+  {
+    "id": "lp-cypress",
+    "name": "Cypress Hill Charitable",
+    "type": "Foundation",
+    "aum": 850000000,
+    "aumLabel": "$850M",
+    "hqCity": "Atlanta",
+    "hqCountry": "USA",
+    "brandColor": "#4D7A5E",
+    "initials": "CY",
+    "primaryContact": {
+      "id": "contact-cy-1",
+      "firstName": "Angela",
+      "lastName": "Reeves",
+      "title": "Director of Investments",
+      "email": "areeves@cypresshill.org"
+    },
+    "ownerCsmId": "csm-sofia",
+    "preferences": {
+      "strategiesInterested": [
+        {"strategy": "Healthcare", "priority": 1, "themes": ["Oncology", "Gene Therapy", "Diagnostics"]},
+        {"strategy": "BioTech", "priority": 2, "themes": ["Drug Discovery", "Genomics", "Rare Disease"]},
+        {"strategy": "VC", "priority": 3, "themes": ["Health Tech", "BioTech VC", "Clinical Stage"]}
+      ],
+      "strategiesExcluded": ["GlobalMacro", "Quant", "DistressedDebt", "Infrastructure"],
+      "fundAumRange": [100000000, 1500000000],
+      "firmAumRange": [200000000, 5000000000],
+      "ticketRange": [2000000, 10000000],
+      "geographicFocus": ["NorthAmerica", "Europe"],
+      "geographicExcluded": ["EmergingMarkets", "AsiaPacific", "Japan"],
+      "lockupMaxMonths": 60,
+      "managementFeeMaxPct": 2.5,
+      "performanceFeeMaxPct": 20,
+      "trackRecordMinYears": 3,
+      "existingExposures": [
+        {"strategy": "Healthcare", "firmIds": []},
+        {"strategy": "BioTech", "firmIds": []}
+      ],
+      "esgRequired": true,
+      "notes": "Cypress Hill is a healthcare-focused charitable foundation with a 5% annual payout requirement. They tolerate illiquidity and longer J-curves for biotech/VC strategies. Impact reporting is required annually.",
+      "updatedAt": "2026-04-25T10:00:00Z"
+    }
+  }
+]

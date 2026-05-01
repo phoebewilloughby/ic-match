@@ -1,0 +1,7 @@
+[
+  {"id":"csm-phoebe","name":"Phoebe Willoughby","email":"pwilloughby@iconnections.io","role":"Senior CSM","initials":"PW","avatarColor":"#6A2B7E"},
+  {"id":"csm-marcus","name":"Marcus Chen","email":"mchen@iconnections.io","role":"CSM","initials":"MC","avatarColor":"#5B7FB1"},
+  {"id":"csm-olivia","name":"Olivia Rashidi","email":"orashidi@iconnections.io","role":"CSM","initials":"OR","avatarColor":"#4A7C59"},
+  {"id":"csm-james","name":"James Okafor","email":"jokafor@iconnections.io","role":"Lead CSM","initials":"JO","avatarColor":"#C19A4A"},
+  {"id":"csm-sofia","name":"Sofia Almeida","email":"salmeida@iconnections.io","role":"Junior CSM","initials":"SA","avatarColor":"#B5564E"}
+]

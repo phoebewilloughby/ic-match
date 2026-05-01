@@ -1,0 +1,7391 @@
+[
+  {
+    "id": "match-lp-mendoza-fund-vesper",
+    "lpId": "lp-mendoza",
+    "fundId": "fund-vesper",
+    "score": 93,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Global Macro is Mendoza's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $10M–$30M ticket fits inside Vesper Macro Partners's $5M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Discretionary aligns with Mendoza's themes: G10 FX, EM rates",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 83,
+        "weighted": 12.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 85,
+        "weighted": 8.5
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 65,
+        "weighted": 3.3
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-glenfield-fund-brightwater",
+    "lpId": "lp-glenfield",
+    "fundId": "fund-brightwater",
+    "score": 93,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Direct Lending is Glenfield's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $50M–$300M ticket fits inside Brightwater Credit's $25M–$250M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Senior Secured aligns with Glenfield's themes: Sponsor-backed, Mid-Market",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 90,
+        "weighted": 13.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 66,
+        "weighted": 6.6
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-halberd-fund-linden",
+    "lpId": "lp-halberd",
+    "fundId": "fund-linden",
+    "score": 93,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Healthcare is Halberd's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $3M–$15M ticket fits inside Linden Healthcare Partners's $5M–$40M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Healthcare L/S aligns with Halberd's themes: Services, Biopharma",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 77,
+        "weighted": 11.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 99,
+        "weighted": 9.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 34,
+        "weighted": 1.7
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-larkspur-fund-polaris",
+    "lpId": "lp-larkspur",
+    "fundId": "fund-polaris",
+    "score": 92,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Growth Equity is Larkspur's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $10M–$50M ticket fits inside Polaris Growth Equity's $10M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Growth Buyout aligns with Larkspur's themes: SaaS, Consumer Tech",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 48-month lock is 12 months over their 36-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 88,
+        "weighted": 13.2
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 4,
+        "weighted": 0.2
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-drayson-fund-vesper",
+    "lpId": "lp-drayson",
+    "fundId": "fund-vesper",
+    "score": 92,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Global Macro is Drayson's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $20M–$80M ticket fits inside Vesper Macro Partners's $5M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on U K",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 91,
+        "weighted": 13.7
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 68,
+        "weighted": 6.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-chestnut-fund-aldercrest",
+    "lpId": "lp-chestnut",
+    "fundId": "fund-aldercrest",
+    "score": 91,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Long/Short Equity is Chestnut's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $10M–$40M ticket fits inside Aldercrest Capital's $10M–$100M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 80,
+        "weighted": 12
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 88,
+        "weighted": 8.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 81,
+        "weighted": 4.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-northwind-fund-forge",
+    "lpId": "lp-northwind",
+    "fundId": "fund-forge",
+    "score": 89,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Private Equity is Northwind's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $25M–$100M ticket fits inside Forge Mid-Market's $25M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 83,
+        "weighted": 12.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 72,
+        "weighted": 7.2
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-northwind-fund-polaris",
+    "lpId": "lp-northwind",
+    "fundId": "fund-polaris",
+    "score": 88,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Growth Equity is Northwind's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $25M–$100M ticket fits inside Polaris Growth Equity's $10M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Growth Buyout aligns with Northwind's themes: B2B SaaS, Marketplace",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 82,
+        "weighted": 12.3
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 65,
+        "weighted": 6.5
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-marwick-fund-sumak",
+    "lpId": "lp-marwick",
+    "fundId": "fund-sumak",
+    "score": 87,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Infrastructure is Marwick's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $75M–$250M ticket fits inside Sumak Infrastructure's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Core-Plus aligns with Marwick's themes: Renewables, Digital Infrastructure",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Geographic fit: confirm appetite for UK-domiciled managers",
+        "severity": "low",
+        "dimension": "geographicFit"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 85,
+        "weighted": 12.8
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 69,
+        "weighted": 6.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 60,
+        "weighted": 6
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 56,
+        "weighted": 2.8
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-sandalwood-fund-forge",
+    "lpId": "lp-sandalwood",
+    "fundId": "fund-forge",
+    "score": 86,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Private Equity is Sandalwood's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $15M–$50M ticket fits inside Forge Mid-Market's $25M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 60-month lock is 24 months over their 36-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 73,
+        "weighted": 11
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 88,
+        "weighted": 8.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-drayson-fund-halcyon",
+    "lpId": "lp-drayson",
+    "fundId": "fund-halcyon",
+    "score": 86,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Quantitative is Drayson's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $20M–$80M ticket fits inside Halcyon Quantitative's $20M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 80,
+        "weighted": 12
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 88,
+        "weighted": 8.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-montblanc-fund-halcyon",
+    "lpId": "lp-montblanc",
+    "fundId": "fund-halcyon",
+    "score": 86,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Quantitative is Mont-Blanc's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $50M–$200M ticket fits inside Halcyon Quantitative's $20M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 95,
+        "weighted": 14.3
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 87,
+        "weighted": 4.4
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-mendoza-fund-cohort",
+    "lpId": "lp-mendoza",
+    "fundId": "fund-cohort",
+    "score": 85,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Global Macro is Mendoza's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $10M–$30M ticket fits inside Cohort Asia Macro's $5M–$50M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on Asia Pacific",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Fund AUM is toward the lower end of their preferred range",
+        "severity": "low",
+        "dimension": "aumFit"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 90,
+        "weighted": 13.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 63,
+        "weighted": 6.3
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 65,
+        "weighted": 3.3
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-chestnut-fund-kestrel",
+    "lpId": "lp-chestnut",
+    "fundId": "fund-kestrel",
+    "score": 85,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Event Driven is Chestnut's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $10M–$40M ticket fits inside Kestrel Special Situations's $5M–$50M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 97,
+        "weighted": 14.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 67,
+        "weighted": 6.7
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 81,
+        "weighted": 4.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-vermillion-fund-brightwater",
+    "lpId": "lp-vermillion",
+    "fundId": "fund-brightwater",
+    "score": 85,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Direct Lending is Vermillion's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $25M–$75M ticket fits inside Brightwater Credit's $25M–$250M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 77,
+        "weighted": 11.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 78,
+        "weighted": 7.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 62,
+        "weighted": 3.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-mendoza-fund-aldercrest",
+    "lpId": "lp-mendoza",
+    "fundId": "fund-aldercrest",
+    "score": 84,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Long/Short Equity is Mendoza's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $10M–$30M ticket fits inside Aldercrest Capital's $10M–$100M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 77,
+        "weighted": 11.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 94,
+        "weighted": 9.4
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 65,
+        "weighted": 3.3
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-cobalt-fund-linden",
+    "lpId": "lp-cobalt",
+    "fundId": "fund-linden",
+    "score": 84,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Healthcare is Cobalt's #3 allocation target this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $5M–$25M ticket fits inside Linden Healthcare Partners's $5M–$40M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Healthcare L/S aligns with Cobalt's themes: Biopharma, MedTech",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 60,
+        "weighted": 18
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 87,
+        "weighted": 13.1
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 77,
+        "weighted": 7.7
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-drayson-fund-cohort",
+    "lpId": "lp-drayson",
+    "fundId": "fund-cohort",
+    "score": 84,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Global Macro is Drayson's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $20M–$80M ticket fits inside Cohort Asia Macro's $5M–$50M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on Asia Pacific",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Fund AUM is toward the lower end of their preferred range",
+        "severity": "low",
+        "dimension": "aumFit"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 70,
+        "weighted": 10.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 61,
+        "weighted": 6.1
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-eastpark-fund-sumak",
+    "lpId": "lp-eastpark",
+    "fundId": "fund-sumak",
+    "score": 83,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Infrastructure is Eastpark's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $100M–$500M ticket fits inside Sumak Infrastructure's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Core-Plus aligns with Eastpark's themes: Renewables, Digital",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Geographic fit: confirm appetite for UK-domiciled managers",
+        "severity": "low",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "Lockup: 60-month lock is 48 months over their 12-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 97,
+        "weighted": 14.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 63,
+        "weighted": 6.3
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 60,
+        "weighted": 6
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 50,
+        "weighted": 2.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-drayson-fund-tessellate",
+    "lpId": "lp-drayson",
+    "fundId": "fund-tessellate",
+    "score": 82,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Quantitative is Drayson's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $20M–$80M ticket fits inside Tessellate Quantitative's $25M–$300M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 75,
+        "weighted": 11.3
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 85,
+        "weighted": 8.5
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-montblanc-fund-tessellate",
+    "lpId": "lp-montblanc",
+    "fundId": "fund-tessellate",
+    "score": 82,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Quantitative is Mont-Blanc's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $50M–$200M ticket fits inside Tessellate Quantitative's $25M–$300M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 92,
+        "weighted": 13.8
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 69,
+        "weighted": 6.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 87,
+        "weighted": 4.4
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-larkspur-fund-aldercrest",
+    "lpId": "lp-larkspur",
+    "fundId": "fund-aldercrest",
+    "score": 81,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Long/Short Equity is Larkspur's #3 allocation target this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $10M–$50M ticket fits inside Aldercrest Capital's $10M–$100M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 60,
+        "weighted": 18
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 83,
+        "weighted": 12.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 94,
+        "weighted": 9.4
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-marwick-fund-stonemoor",
+    "lpId": "lp-marwick",
+    "fundId": "fund-stonemoor",
+    "score": 81,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Real Estate is Marwick's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $75M–$250M ticket fits inside Stonemoor Real Estate Partners's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Perf fee: 20% exceeds their preference",
+        "severity": "low",
+        "dimension": "feeCompatibility"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 85,
+        "weighted": 12.8
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 50,
+        "weighted": 2.5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 56,
+        "weighted": 2.8
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-glenfield-fund-stonemoor",
+    "lpId": "lp-glenfield",
+    "fundId": "fund-stonemoor",
+    "score": 80,
+    "band": "strong",
+    "reasons": [
+      {
+        "text": "Real Estate is Glenfield's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $50M–$300M ticket fits inside Stonemoor Real Estate Partners's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 36-month lock is 24 months over their 12-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 87,
+        "weighted": 13.1
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 77,
+        "weighted": 7.7
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-sandalwood-fund-polaris",
+    "lpId": "lp-sandalwood",
+    "fundId": "fund-polaris",
+    "score": 79,
+    "band": "decent",
+    "reasons": [
+      {
+        "text": "Growth Equity is Sandalwood's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $15M–$50M ticket fits inside Polaris Growth Equity's $10M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 48-month lock is 12 months over their 36-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 91,
+        "weighted": 13.7
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 74,
+        "weighted": 7.4
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 4,
+        "weighted": 0.2
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-cypress-fund-northstar",
+    "lpId": "lp-cypress",
+    "fundId": "fund-northstar",
+    "score": 78,
+    "band": "decent",
+    "reasons": [
+      {
+        "text": "BioTech is Cypress's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $2M–$10M ticket fits inside Northstar Biotech Ventures's $2M–$20M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Northstar Biotech Ventures's $800M fund AUM sits well within Cypress's preferred range",
+        "icon": "target",
+        "dimension": "aumFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 84-month lock is 24 months over their 60-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 83,
+        "weighted": 12.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 75,
+        "weighted": 7.5
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 31,
+        "weighted": 1.6
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-sandalwood-fund-vesper",
+    "lpId": "lp-sandalwood",
+    "fundId": "fund-vesper",
+    "score": 76,
+    "band": "decent",
+    "reasons": [
+      {
+        "text": "Global Macro is Sandalwood's #3 allocation target this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $15M–$50M ticket fits inside Vesper Macro Partners's $5M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "9-year track record with 11.4% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Geographic fit: confirm appetite for UK-domiciled managers",
+        "severity": "low",
+        "dimension": "geographicFit"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 60,
+        "weighted": 18
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 94,
+        "weighted": 14.1
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 72,
+        "weighted": 7.2
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 60,
+        "weighted": 6
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-cobalt-fund-quartzlight",
+    "lpId": "lp-cobalt",
+    "fundId": "fund-quartzlight",
+    "score": 75,
+    "band": "decent",
+    "reasons": [
+      {
+        "text": "Venture Capital is Cobalt's #1 stated interest this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Early Stage aligns with Cobalt's themes: Climate Tech, SaaS",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Ticket: LP may want a larger check than fund typically accepts",
+        "severity": "low",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Lockup: 84-month lock is 36 months over their 48-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 100,
+        "weighted": 30
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 73,
+        "weighted": 7.3
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 75,
+        "weighted": 7.5
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-halberd-fund-quartzlight",
+    "lpId": "lp-halberd",
+    "fundId": "fund-quartzlight",
+    "score": 74,
+    "band": "decent",
+    "reasons": [
+      {
+        "text": "Venture Capital is Halberd's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $3M–$15M ticket fits inside Quartzlight Ventures's $1M–$10M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 84-month lock is 36 months over their 48-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 77,
+        "weighted": 11.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 69,
+        "weighted": 6.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 75,
+        "weighted": 7.5
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 34,
+        "weighted": 1.7
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-halberd-fund-polaris",
+    "lpId": "lp-halberd",
+    "fundId": "fund-polaris",
+    "score": 74,
+    "band": "decent",
+    "reasons": [
+      {
+        "text": "Growth Equity is Halberd's #3 allocation target this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $3M–$15M ticket fits inside Polaris Growth Equity's $10M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 60,
+        "weighted": 18
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 80,
+        "weighted": 12
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 82,
+        "weighted": 8.2
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 34,
+        "weighted": 1.7
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-drayson-fund-kestrel",
+    "lpId": "lp-drayson",
+    "fundId": "fund-kestrel",
+    "score": 73,
+    "band": "decent",
+    "reasons": [
+      {
+        "text": "Event Driven is Drayson's #3 allocation target this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $20M–$80M ticket fits inside Kestrel Special Situations's $5M–$50M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 60,
+        "weighted": 18
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 70,
+        "weighted": 10.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 64,
+        "weighted": 6.4
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-eastpark-fund-stonemoor",
+    "lpId": "lp-eastpark",
+    "fundId": "fund-stonemoor",
+    "score": 73,
+    "band": "decent",
+    "reasons": [
+      {
+        "text": "Real Estate is Eastpark's #2 priority strategy this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $100M–$500M ticket fits inside Stonemoor Real Estate Partners's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 36-month lock is 24 months over their 12-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      },
+      {
+        "text": "Perf fee: 20% exceeds their preference",
+        "severity": "low",
+        "dimension": "feeCompatibility"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 80,
+        "weighted": 24
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 97,
+        "weighted": 14.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 68,
+        "weighted": 6.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 50,
+        "weighted": 2.5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 50,
+        "weighted": 2.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-glenfield-fund-sumak",
+    "lpId": "lp-glenfield",
+    "fundId": "fund-sumak",
+    "score": 72,
+    "band": "decent",
+    "reasons": [
+      {
+        "text": "Infrastructure is Glenfield's #3 allocation target this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $50M–$300M ticket fits inside Sumak Infrastructure's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Core-Plus aligns with Glenfield's themes: Renewables, Digital",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Geographic fit: confirm appetite for UK-domiciled managers",
+        "severity": "low",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "Lockup: 60-month lock is 48 months over their 12-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 60,
+        "weighted": 18
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 87,
+        "weighted": 13.1
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 67,
+        "weighted": 6.7
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 60,
+        "weighted": 6
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-pinehurst-fund-sumak",
+    "lpId": "lp-pinehurst",
+    "fundId": "fund-sumak",
+    "score": 71,
+    "band": "decent",
+    "reasons": [
+      {
+        "text": "Infrastructure is Pinehurst's #3 allocation target this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $50M–$200M ticket fits inside Sumak Infrastructure's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Core-Plus aligns with Pinehurst's themes: Renewables, Transport",
+        "icon": "sparkle",
+        "dimension": "subStrategyAlignment"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Geographic fit: confirm appetite for UK-domiciled managers",
+        "severity": "low",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "Lockup: 60-month lock is 36 months over their 24-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 60,
+        "weighted": 18
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 80,
+        "weighted": 12
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 71,
+        "weighted": 7.1
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 60,
+        "weighted": 6
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 84,
+        "weighted": 4.2
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-cypress-fund-quartzlight",
+    "lpId": "lp-cypress",
+    "fundId": "fund-quartzlight",
+    "score": 69,
+    "band": "decent",
+    "reasons": [
+      {
+        "text": "Venture Capital is Cypress's #3 allocation target this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Their $2M–$10M ticket fits inside Quartzlight Ventures's $1M–$10M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 84-month lock is 24 months over their 60-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 60,
+        "weighted": 18
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 97,
+        "weighted": 14.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 78,
+        "weighted": 7.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 75,
+        "weighted": 7.5
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 31,
+        "weighted": 1.6
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-eastpark-fund-brightwater",
+    "lpId": "lp-eastpark",
+    "fundId": "fund-brightwater",
+    "score": 68,
+    "band": "decent",
+    "reasons": [
+      {
+        "text": "Direct Lending is Eastpark's #3 allocation target this quarter",
+        "icon": "check",
+        "dimension": "strategyAlignment"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "Their $100M–$500M ticket fits inside Brightwater Credit's $25M–$250M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Ticket: LP may want a larger check than fund typically accepts",
+        "severity": "low",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Fund AUM is toward the lower end of their preferred range",
+        "severity": "low",
+        "dimension": "aumFit"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 60,
+        "weighted": 18
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 40,
+        "weighted": 4
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 60,
+        "weighted": 9
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 62,
+        "weighted": 6.2
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 50,
+        "weighted": 2.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-larkspur-fund-kestrel",
+    "lpId": "lp-larkspur",
+    "fundId": "fund-kestrel",
+    "score": 59,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$50M ticket fits inside Kestrel Special Situations's $5M–$50M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "8-year track record with 10.9% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 97,
+        "weighted": 14.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 72,
+        "weighted": 7.2
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-larkspur-fund-linden",
+    "lpId": "lp-larkspur",
+    "fundId": "fund-linden",
+    "score": 59,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$50M ticket fits inside Linden Healthcare Partners's $5M–$40M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "6-year track record with 16.3% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 87,
+        "weighted": 13.1
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-mendoza-fund-linden",
+    "lpId": "lp-mendoza",
+    "fundId": "fund-linden",
+    "score": 59,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$30M ticket fits inside Linden Healthcare Partners's $5M–$40M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "6-year track record with 16.3% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 96,
+        "weighted": 14.4
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 65,
+        "weighted": 3.3
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-chestnut-fund-linden",
+    "lpId": "lp-chestnut",
+    "fundId": "fund-linden",
+    "score": 59,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$40M ticket fits inside Linden Healthcare Partners's $5M–$40M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "6-year track record with 16.3% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 96,
+        "weighted": 14.4
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 72,
+        "weighted": 7.2
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 81,
+        "weighted": 4.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-drayson-fund-aldercrest",
+    "lpId": "lp-drayson",
+    "fundId": "fund-aldercrest",
+    "score": 59,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $20M–$80M ticket fits inside Aldercrest Capital's $10M–$100M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "12-year track record with 14.2% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 97,
+        "weighted": 14.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 74,
+        "weighted": 7.4
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-larkspur-fund-blackthorn",
+    "lpId": "lp-larkspur",
+    "fundId": "fund-blackthorn",
+    "score": 58,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$50M ticket fits inside Blackthorn Distressed Debt's $25M–$150M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "14-year track record with 15.8% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 72,
+        "weighted": 10.8
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 94,
+        "weighted": 9.4
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-northwind-fund-aldercrest",
+    "lpId": "lp-northwind",
+    "fundId": "fund-aldercrest",
+    "score": 58,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $25M–$100M ticket fits inside Aldercrest Capital's $10M–$100M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "12-year track record with 14.2% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 95,
+        "weighted": 14.3
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 69,
+        "weighted": 6.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-northwind-fund-halcyon",
+    "lpId": "lp-northwind",
+    "fundId": "fund-halcyon",
+    "score": 58,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $25M–$100M ticket fits inside Halcyon Quantitative's $20M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "13-year track record with 12.7% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 84,
+        "weighted": 12.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 79,
+        "weighted": 7.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-northwind-fund-blackthorn",
+    "lpId": "lp-northwind",
+    "fundId": "fund-blackthorn",
+    "score": 58,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $25M–$100M ticket fits inside Blackthorn Distressed Debt's $25M–$150M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "14-year track record with 15.8% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 88,
+        "weighted": 13.2
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 69,
+        "weighted": 6.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-sandalwood-fund-aldercrest",
+    "lpId": "lp-sandalwood",
+    "fundId": "fund-aldercrest",
+    "score": 58,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $15M–$50M ticket fits inside Aldercrest Capital's $10M–$100M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "12-year track record with 14.2% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 85,
+        "weighted": 12.8
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 82,
+        "weighted": 8.2
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-pinehurst-fund-brightwater",
+    "lpId": "lp-pinehurst",
+    "fundId": "fund-brightwater",
+    "score": 57,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $50M–$200M ticket fits inside Brightwater Credit's $25M–$250M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "11-year track record with 9.8% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 97,
+        "weighted": 14.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 70,
+        "weighted": 7
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 84,
+        "weighted": 4.2
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-pinehurst-fund-tessellate",
+    "lpId": "lp-pinehurst",
+    "fundId": "fund-tessellate",
+    "score": 57,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $50M–$200M ticket fits inside Tessellate Quantitative's $25M–$300M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "11-year track record with 11.8% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 92,
+        "weighted": 13.8
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 74,
+        "weighted": 7.4
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 84,
+        "weighted": 4.2
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-northwind-fund-stonemoor",
+    "lpId": "lp-northwind",
+    "fundId": "fund-stonemoor",
+    "score": 57,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $25M–$100M ticket fits inside Stonemoor Real Estate Partners's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "15-year track record with 13.1% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 72,
+        "weighted": 10.8
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 89,
+        "weighted": 8.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-chestnut-fund-vesper",
+    "lpId": "lp-chestnut",
+    "fundId": "fund-vesper",
+    "score": 57,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$40M ticket fits inside Vesper Macro Partners's $5M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on U K",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "9-year track record with 11.4% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 87,
+        "weighted": 13.1
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 75,
+        "weighted": 7.5
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 81,
+        "weighted": 4.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-sandalwood-fund-kestrel",
+    "lpId": "lp-sandalwood",
+    "fundId": "fund-kestrel",
+    "score": 57,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $15M–$50M ticket fits inside Kestrel Special Situations's $5M–$50M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "8-year track record with 10.9% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 93,
+        "weighted": 14
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 66,
+        "weighted": 6.6
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-sandalwood-fund-blackthorn",
+    "lpId": "lp-sandalwood",
+    "fundId": "fund-blackthorn",
+    "score": 57,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $15M–$50M ticket fits inside Blackthorn Distressed Debt's $25M–$150M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "14-year track record with 15.8% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 74,
+        "weighted": 11.1
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 82,
+        "weighted": 8.2
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-mendoza-fund-kestrel",
+    "lpId": "lp-mendoza",
+    "fundId": "fund-kestrel",
+    "score": 56,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$30M ticket fits inside Kestrel Special Situations's $5M–$50M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "8-year track record with 10.9% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 90,
+        "weighted": 13.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 72,
+        "weighted": 7.2
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 65,
+        "weighted": 3.3
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-northwind-fund-tessellate",
+    "lpId": "lp-northwind",
+    "fundId": "fund-tessellate",
+    "score": 56,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $25M–$100M ticket fits inside Tessellate Quantitative's $25M–$300M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "11-year track record with 11.8% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 78,
+        "weighted": 11.7
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 77,
+        "weighted": 7.7
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-chestnut-fund-halcyon",
+    "lpId": "lp-chestnut",
+    "fundId": "fund-halcyon",
+    "score": 56,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$40M ticket fits inside Halcyon Quantitative's $20M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "13-year track record with 12.7% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 72,
+        "weighted": 10.8
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 87,
+        "weighted": 8.7
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 81,
+        "weighted": 4.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-drayson-fund-brightwater",
+    "lpId": "lp-drayson",
+    "fundId": "fund-brightwater",
+    "score": 56,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $20M–$80M ticket fits inside Brightwater Credit's $25M–$250M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "Brightwater Credit's $4.2B fund AUM sits well within Drayson's preferred range",
+        "icon": "target",
+        "dimension": "aumFit"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 77,
+        "weighted": 11.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-larkspur-fund-vesper",
+    "lpId": "lp-larkspur",
+    "fundId": "fund-vesper",
+    "score": 55,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$50M ticket fits inside Vesper Macro Partners's $5M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "9-year track record with 11.4% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      },
+      {
+        "text": "Vesper Macro Partners's $1.9B fund AUM sits well within Larkspur's preferred range",
+        "icon": "target",
+        "dimension": "aumFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Geographic fit: confirm appetite for UK-domiciled managers",
+        "severity": "low",
+        "dimension": "geographicFit"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 91,
+        "weighted": 13.7
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 85,
+        "weighted": 8.5
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 60,
+        "weighted": 6
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-northwind-fund-brightwater",
+    "lpId": "lp-northwind",
+    "fundId": "fund-brightwater",
+    "score": 55,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $25M–$100M ticket fits inside Brightwater Credit's $25M–$250M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "11-year track record with 9.8% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 80,
+        "weighted": 12
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 73,
+        "weighted": 7.3
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-marwick-fund-brightwater",
+    "lpId": "lp-marwick",
+    "fundId": "fund-brightwater",
+    "score": 55,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $75M–$250M ticket fits inside Brightwater Credit's $25M–$250M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "11-year track record with 9.8% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 93,
+        "weighted": 14
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 68,
+        "weighted": 6.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 56,
+        "weighted": 2.8
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-sandalwood-fund-linden",
+    "lpId": "lp-sandalwood",
+    "fundId": "fund-linden",
+    "score": 55,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $15M–$50M ticket fits inside Linden Healthcare Partners's $5M–$40M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "6-year track record with 16.3% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 83,
+        "weighted": 12.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 69,
+        "weighted": 6.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 84,
+        "weighted": 8.4
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-drayson-fund-polaris",
+    "lpId": "lp-drayson",
+    "fundId": "fund-polaris",
+    "score": 54,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $20M–$80M ticket fits inside Polaris Growth Equity's $10M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "8-year track record with 21.2% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 48-month lock is 24 months over their 24-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 93,
+        "weighted": 14
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 69,
+        "weighted": 6.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-pinehurst-fund-forge",
+    "lpId": "lp-pinehurst",
+    "fundId": "fund-forge",
+    "score": 53,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $50M–$200M ticket fits inside Forge Mid-Market's $25M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "10-year track record with 18.4% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 60-month lock is 36 months over their 24-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 96,
+        "weighted": 14.4
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 68,
+        "weighted": 6.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 84,
+        "weighted": 4.2
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-larkspur-fund-cohort",
+    "lpId": "lp-larkspur",
+    "fundId": "fund-cohort",
+    "score": 53,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$50M ticket fits inside Cohort Asia Macro's $5M–$50M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "5-year track record with 9.1% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      },
+      {
+        "text": "Cohort Asia Macro's $650M fund AUM sits well within Larkspur's preferred range",
+        "icon": "target",
+        "dimension": "aumFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Fund AUM is toward the lower end of their preferred range",
+        "severity": "low",
+        "dimension": "aumFit"
+      },
+      {
+        "text": "Geographic fit: confirm appetite for Singapore-domiciled managers",
+        "severity": "low",
+        "dimension": "geographicFit"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 97,
+        "weighted": 14.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 63,
+        "weighted": 6.3
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 60,
+        "weighted": 6
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-cobalt-fund-northstar",
+    "lpId": "lp-cobalt",
+    "fundId": "fund-northstar",
+    "score": 53,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $5M–$25M ticket fits inside Northstar Biotech Ventures's $2M–$20M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "Northstar Biotech Ventures's $800M fund AUM sits well within Cobalt's preferred range",
+        "icon": "target",
+        "dimension": "aumFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 84-month lock is 36 months over their 48-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 87,
+        "weighted": 13.1
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 89,
+        "weighted": 8.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 75,
+        "weighted": 7.5
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-chestnut-fund-polaris",
+    "lpId": "lp-chestnut",
+    "fundId": "fund-polaris",
+    "score": 53,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$40M ticket fits inside Polaris Growth Equity's $10M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "8-year track record with 21.2% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 48-month lock is 24 months over their 24-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 84,
+        "weighted": 12.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 78,
+        "weighted": 7.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 81,
+        "weighted": 4.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-drayson-fund-blackthorn",
+    "lpId": "lp-drayson",
+    "fundId": "fund-blackthorn",
+    "score": 53,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $20M–$80M ticket fits inside Blackthorn Distressed Debt's $25M–$150M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "14-year track record with 15.8% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 36-month lock is 12 months over their 24-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 82,
+        "weighted": 12.3
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 74,
+        "weighted": 7.4
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 4,
+        "weighted": 0.2
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-drayson-fund-forge",
+    "lpId": "lp-drayson",
+    "fundId": "fund-forge",
+    "score": 53,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $20M–$80M ticket fits inside Forge Mid-Market's $25M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "10-year track record with 18.4% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 60-month lock is 36 months over their 24-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 79,
+        "weighted": 11.9
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 78,
+        "weighted": 7.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-pinehurst-fund-stonemoor",
+    "lpId": "lp-pinehurst",
+    "fundId": "fund-stonemoor",
+    "score": 52,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $50M–$200M ticket fits inside Stonemoor Real Estate Partners's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "15-year track record with 13.1% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 36-month lock is 12 months over their 24-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 80,
+        "weighted": 12
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 86,
+        "weighted": 8.6
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 4,
+        "weighted": 0.2
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 84,
+        "weighted": 4.2
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-larkspur-fund-forge",
+    "lpId": "lp-larkspur",
+    "fundId": "fund-forge",
+    "score": 52,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$50M ticket fits inside Forge Mid-Market's $25M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "10-year track record with 18.4% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 60-month lock is 24 months over their 36-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 72,
+        "weighted": 10.8
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 81,
+        "weighted": 8.1
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-mendoza-fund-polaris",
+    "lpId": "lp-mendoza",
+    "fundId": "fund-polaris",
+    "score": 52,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$30M ticket fits inside Polaris Growth Equity's $10M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "8-year track record with 21.2% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 48-month lock is 30 months over their 18-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 79,
+        "weighted": 11.9
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 65,
+        "weighted": 3.3
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-northwind-fund-vesper",
+    "lpId": "lp-northwind",
+    "fundId": "fund-vesper",
+    "score": 52,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $25M–$100M ticket fits inside Vesper Macro Partners's $5M–$75M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "9-year track record with 11.4% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      },
+      {
+        "text": "Vesper Macro Partners's $1.9B fund AUM sits well within Northwind's preferred range",
+        "icon": "target",
+        "dimension": "aumFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Geographic fit: confirm appetite for UK-domiciled managers",
+        "severity": "low",
+        "dimension": "geographicFit"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 81,
+        "weighted": 12.2
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 64,
+        "weighted": 6.4
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 60,
+        "weighted": 6
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-chestnut-fund-blackthorn",
+    "lpId": "lp-chestnut",
+    "fundId": "fund-blackthorn",
+    "score": 52,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$40M ticket fits inside Blackthorn Distressed Debt's $25M–$150M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "14-year track record with 15.8% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 36-month lock is 12 months over their 24-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 70,
+        "weighted": 10.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 88,
+        "weighted": 8.8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 4,
+        "weighted": 0.2
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 81,
+        "weighted": 4.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-chestnut-fund-forge",
+    "lpId": "lp-chestnut",
+    "fundId": "fund-forge",
+    "score": 52,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$40M ticket fits inside Forge Mid-Market's $25M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "10-year track record with 18.4% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 60-month lock is 36 months over their 24-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 70,
+        "weighted": 10.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 95,
+        "weighted": 9.5
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 81,
+        "weighted": 4.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-chestnut-fund-cohort",
+    "lpId": "lp-chestnut",
+    "fundId": "fund-cohort",
+    "score": 52,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $10M–$40M ticket fits inside Cohort Asia Macro's $5M–$50M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "5-year track record with 9.1% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      },
+      {
+        "text": "Cohort Asia Macro's $650M fund AUM sits well within Chestnut's preferred range",
+        "icon": "target",
+        "dimension": "aumFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Fund AUM is toward the lower end of their preferred range",
+        "severity": "low",
+        "dimension": "aumFit"
+      },
+      {
+        "text": "Geographic fit: confirm appetite for Singapore-domiciled managers",
+        "severity": "low",
+        "dimension": "geographicFit"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 97,
+        "weighted": 14.6
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 62,
+        "weighted": 6.2
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 60,
+        "weighted": 6
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 81,
+        "weighted": 4.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-montblanc-fund-stonemoor",
+    "lpId": "lp-montblanc",
+    "fundId": "fund-stonemoor",
+    "score": 51,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $50M–$200M ticket fits inside Stonemoor Real Estate Partners's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "15-year track record with 13.1% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 36-month lock is 12 months over their 24-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 80,
+        "weighted": 12
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 77,
+        "weighted": 7.7
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 4,
+        "weighted": 0.2
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 87,
+        "weighted": 4.4
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-mendoza-fund-blackthorn",
+    "lpId": "lp-mendoza",
+    "fundId": "fund-blackthorn",
+    "score": 50,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "14-year track record with 15.8% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      },
+      {
+        "text": "Blackthorn Distressed Debt's $3.1B fund AUM sits well within Mendoza's preferred range",
+        "icon": "target",
+        "dimension": "aumFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Ticket: LP's typical check size may be below fund's preferred minimum",
+        "severity": "medium",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Lockup: 36-month lock is 18 months over their 18-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 60,
+        "weighted": 9
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 94,
+        "weighted": 9.4
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 65,
+        "weighted": 3.3
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-marwick-fund-forge",
+    "lpId": "lp-marwick",
+    "fundId": "fund-forge",
+    "score": 50,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $75M–$250M ticket fits inside Forge Mid-Market's $25M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "10-year track record with 18.4% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Mgmt fee: 1.75% exceeds their 1.5% ceiling",
+        "severity": "medium",
+        "dimension": "feeCompatibility"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 83,
+        "weighted": 12.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 66,
+        "weighted": 6.6
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 10,
+        "weighted": 0.5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 56,
+        "weighted": 2.8
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-montblanc-fund-sumak",
+    "lpId": "lp-montblanc",
+    "fundId": "fund-sumak",
+    "score": 50,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $50M–$200M ticket fits inside Sumak Infrastructure's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on U K",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "13-year track record with 10.2% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 60-month lock is 36 months over their 24-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 80,
+        "weighted": 12
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 67,
+        "weighted": 6.7
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 87,
+        "weighted": 4.4
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-glenfield-fund-blackthorn",
+    "lpId": "lp-glenfield",
+    "fundId": "fund-blackthorn",
+    "score": 49,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $50M–$300M ticket fits inside Blackthorn Distressed Debt's $25M–$150M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "14-year track record with 15.8% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Ticket: LP may want a larger check than fund typically accepts",
+        "severity": "low",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Lockup: 36-month lock is 24 months over their 12-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 67,
+        "weighted": 10.1
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 63,
+        "weighted": 6.3
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-halberd-fund-northstar",
+    "lpId": "lp-halberd",
+    "fundId": "fund-northstar",
+    "score": 49,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $3M–$15M ticket fits inside Northstar Biotech Ventures's $2M–$20M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "Northstar Biotech Ventures's $800M fund AUM sits well within Halberd's preferred range",
+        "icon": "target",
+        "dimension": "aumFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Lockup: 84-month lock is 36 months over their 48-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 93,
+        "weighted": 14
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 79,
+        "weighted": 7.9
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 75,
+        "weighted": 7.5
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 34,
+        "weighted": 1.7
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-mendoza-fund-forge",
+    "lpId": "lp-mendoza",
+    "fundId": "fund-forge",
+    "score": 48,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "10-year track record with 18.4% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      },
+      {
+        "text": "Their $10M–$30M ticket fits inside Forge Mid-Market's $25M–$200M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Ticket: LP's typical check size may be below fund's preferred minimum",
+        "severity": "medium",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Lockup: 60-month lock is 42 months over their 18-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 60,
+        "weighted": 9
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 81,
+        "weighted": 8.1
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 65,
+        "weighted": 3.3
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-vermillion-fund-sumak",
+    "lpId": "lp-vermillion",
+    "fundId": "fund-sumak",
+    "score": 45,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Their $25M–$75M ticket fits inside Sumak Infrastructure's $50M–$500M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "13-year track record with 10.2% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      },
+      {
+        "text": "Sumak Infrastructure's $4.5B fund AUM sits well within Vermillion's preferred range",
+        "icon": "target",
+        "dimension": "aumFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Geographic fit: confirm appetite for UK-domiciled managers",
+        "severity": "low",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "Lockup: 60-month lock is 48 months over their 12-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 70,
+        "weighted": 10.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 80,
+        "weighted": 8
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 60,
+        "weighted": 6
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 62,
+        "weighted": 3.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-glenfield-fund-aldercrest",
+    "lpId": "lp-glenfield",
+    "fundId": "fund-aldercrest",
+    "score": 43,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "12-year track record with 14.2% IRR",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      },
+      {
+        "text": "Aldercrest Capital's $3.1B fund AUM sits well within Glenfield's preferred range",
+        "icon": "target",
+        "dimension": "aumFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Ticket: LP may want a larger check than fund typically accepts",
+        "severity": "low",
+        "dimension": "ticketFit"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 63,
+        "weighted": 6.3
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 90,
+        "weighted": 9
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 90,
+        "weighted": 4.5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-chestnut-fund-northstar",
+    "lpId": "lp-chestnut",
+    "fundId": "fund-northstar",
+    "score": 43,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "Their $10M–$40M ticket fits inside Northstar Biotech Ventures's $2M–$20M range",
+        "icon": "target",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "7-year track record",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Ticket: LP may want a larger check than fund typically accepts",
+        "severity": "low",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Lockup: 84-month lock is 60 months over their 24-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 50,
+        "weighted": 7.5
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 63,
+        "weighted": 6.3
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 75,
+        "weighted": 7.5
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 81,
+        "weighted": 4.1
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  },
+  {
+    "id": "match-lp-larkspur-fund-northstar",
+    "lpId": "lp-larkspur",
+    "fundId": "fund-northstar",
+    "score": 37,
+    "band": "weak",
+    "reasons": [
+      {
+        "text": "Geographic alignment: both focused on North America",
+        "icon": "check",
+        "dimension": "geographicFit"
+      },
+      {
+        "text": "7-year track record",
+        "icon": "sparkle",
+        "dimension": "trackRecord"
+      },
+      {
+        "text": "Northstar Biotech Ventures's $800M fund AUM sits well within Larkspur's preferred range",
+        "icon": "target",
+        "dimension": "aumFit"
+      }
+    ],
+    "watchOuts": [
+      {
+        "text": "Ticket: LP may want a larger check than fund typically accepts",
+        "severity": "low",
+        "dimension": "ticketFit"
+      },
+      {
+        "text": "Lockup: 84-month lock is 48 months over their 36-month tolerance",
+        "severity": "medium",
+        "dimension": "lockupLiquidity"
+      }
+    ],
+    "scoreBreakdown": [
+      {
+        "dimension": "strategyAlignment",
+        "weight": 30,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "subStrategyAlignment",
+        "weight": 10,
+        "subscore": 30,
+        "weighted": 3
+      },
+      {
+        "dimension": "ticketFit",
+        "weight": 15,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "aumFit",
+        "weight": 10,
+        "subscore": 65,
+        "weighted": 6.5
+      },
+      {
+        "dimension": "geographicFit",
+        "weight": 10,
+        "subscore": 100,
+        "weighted": 10
+      },
+      {
+        "dimension": "lockupLiquidity",
+        "weight": 5,
+        "subscore": 0,
+        "weighted": 0
+      },
+      {
+        "dimension": "feeCompatibility",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      },
+      {
+        "dimension": "trackRecord",
+        "weight": 10,
+        "subscore": 75,
+        "weighted": 7.5
+      },
+      {
+        "dimension": "softSignals",
+        "weight": 5,
+        "subscore": 100,
+        "weighted": 5
+      }
+    ],
+    "computedAt": "2026-05-01T11:29:44.154Z",
+    "status": "open"
+  }
+]
